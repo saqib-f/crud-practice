@@ -47,7 +47,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <input type="text" name="first_name" class="form-control" placeholder="Enter first name" required>
   </div>
 
-
+  <div class="mb-3">
+    <label class="form-label">Last Name</label>
+    <input type="text" name="last_name" class="form-control" placeholder="Enter last name" required>
+  </div>
 
   <div class="mb-3">
     <label class="form-label">Email</label>
